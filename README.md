@@ -1,7 +1,7 @@
 - 👋 Hi, I’m Nasim Asiyabi
 - 👩🏻‍💻 I'm currently working on my skills
-- 👀 I’m interested in web developement / ui.ux design / AI.
-- 🌱 I’m currently learning Artificial Inteligence.
+- 👀 I’m interested in web developement / ui.ux design / AI
+- 🌱 I’m currently learning Artificial Inteligence
 - 📫 This is my Telegram  [channel](t.me/CodeLiife)
 - 📁All of my projects are avaliable at [GitHub](https://github.com/Nasim-Asiyabi)
 - ❓Ask me about web developing and AI
